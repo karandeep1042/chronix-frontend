@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" fill="none">
+  <defs>
+    <linearGradient id="chronix-amber" x1="13" y1="8" x2="88" y2="94" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FFD078"/>
+      <stop offset="1" stop-color="#FFA92E"/>
+    </linearGradient>
+  </defs>
+  <rect x="4" y="4" width="92" height="92" rx="27" fill="url(#chronix-amber)"/>
+  <path d="M68.3 32.5A25 25 0 1 0 74 59.1" stroke="#21180D" stroke-linecap="round" stroke-width="8"/>
+  <path d="M74 58.5 76 72l11-8.5" stroke="#21180D" stroke-linecap="round" stroke-linejoin="round" stroke-width="8"/>
+  <path d="M50 34v17l12 7" stroke="#21180D" stroke-linecap="round" stroke-linejoin="round" stroke-width="7"/>
+  <circle cx="50" cy="51" r="3.5" fill="#21180D"/>
+</svg>
